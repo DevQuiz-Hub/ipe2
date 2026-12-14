@@ -1,4 +1,4 @@
-const DATA_FILE = "ipe2_questions.json";
+const DATA_FILE = "ipe2.json";
 
 let settings = {
   show_progress: true,
