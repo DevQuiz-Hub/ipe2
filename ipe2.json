@@ -1,0 +1,1722 @@
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+
+  {
+    "id": "tema1_q1",
+    "type": "single_choice",
+    "question": "¿Qué organismo o entidad ofrece información sobre cursos de formación subvencionados orientados a mejorar la empleabilidad?",
+    "options": [
+      "SEPE (Servicio Público de Empleo Estatal)",
+      "Fundae (Fundación Estatal para la Formación en el Empleo)",
+      "Empléate",
+      "Agencias de Colocación"
+    ],
+    "correct_answer": "Fundae (Fundación Estatal para la Formación en el Empleo)",
+    "explanation": "El temario indica que Fundae ofrece información sobre cursos de formación subvencionados que pueden mejorar la empleabilidad.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 1,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "tema1_q2",
+    "type": "single_choice",
+    "question": "¿Qué plataforma social es una iniciativa del Ministerio de Educación, Formación Profesional y Deportes concebida para conectar a estudiantes, profesores, centros educativos y empresas en el ámbito de la Formación Profesional?",
+    "options": [
+      "FP Conecta",
+      "Xing",
+      "Infoempleo",
+      "Jooble"
+    ],
+    "correct_answer": "FP Conecta",
+    "explanation": "FP Conecta es una plataforma social e iniciativa del Ministerio de Educación, Formación Profesional y Deportes diseñada para conectar a estudiantes, profesores, centros educativos, administraciones, empresas y personas trabajadoras dentro de la Formación Profesional.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 2,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q3",
+    "type": "single_choice",
+    "question": "En LinkedIn, ¿qué son los \"endosos\"?",
+    "options": [
+      "Una validación pública por parte de los contactos de las habilidades listadas en el perfil",
+      "Una entrevista automatizada por vídeo que evalúa competencias blandas",
+      "Un certificado oficial de idiomas según el Marco Común Europeo de Referencia",
+      "Un algoritmo de optimización de ofertas de empleo en portales agregadores"
+    ],
+    "correct_answer": "Una validación pública por parte de los contactos de las habilidades listadas en el perfil",
+    "explanation": "Según el temario, los endosos en LinkedIn son una característica que permite a los contactos validar y reconocer públicamente las habilidades listadas en el perfil como una forma simplificada de recomendación.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 3,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q4",
+    "type": "single_choice",
+    "question": "¿En qué países europeos o entornos es especialmente popular la red profesional Xing en comparación con España?",
+    "options": [
+      "En Alemania y otros países europeos o multinacionales",
+      "Exclusivamente en Francia e Italia",
+      "En Reino Unido y Luxemburgo",
+      "En Dinamarca y Países Bajos"
+    ],
+    "correct_answer": "En Alemania y otros países europeos o multinacionales",
+    "explanation": "El temario señala que, aunque menos conocida en España, Xing es popular en Alemania y otros países europeos y resulta útil para quienes buscan oportunidades en el extranjero o en empresas multinacionales.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 4,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q5",
+    "type": "single_choice",
+    "question": "¿Qué portal de empleo centraliza ofertas de diferentes comunidades autónomas y ofrece recursos adicionales para la formación y la orientación laboral?",
+    "options": [
+      "Portal de Empleo del SEPE",
+      "InfoJobs",
+      "Jooble",
+      "Indeed"
+    ],
+    "correct_answer": "Portal de Empleo del SEPE",
+    "explanation": "El Portal de Empleo del SEPE centraliza ofertas de empleo de distintas comunidades autónomas y proporciona recursos adicionales de formación y orientación laboral.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 5,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q6",
+    "type": "single_choice",
+    "question": "¿Qué hashtag se menciona en el temario como ejemplo para buscar oportunidades laborales en la red social X?",
+    "options": [
+      "#empleo",
+      "#talentodigital",
+      "#fpdual",
+      "#movilidadue"
+    ],
+    "correct_answer": "#empleo",
+    "explanation": "El temario cita hashtags como #empleo, #trabajo y #ofertasdeempleo en X para seguir empresas, reclutadores y ofertas laborales.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 6,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q7",
+    "type": "single_choice",
+    "question": "¿Qué función cumplen los Sistemas de Seguimiento de Candidatos (ATS) impulsados por IA durante la selección?",
+    "options": [
+      "Filtran automáticamente currículums según criterios predefinidos y realizan evaluaciones preliminares",
+      "Sustituyen la redacción de cartas de presentación mediante entrevistas presenciales grupales",
+      "Emiten certificados de movilidad europea para prácticas en el extranjero",
+      "Gestionan prestaciones por desempleo de las comunidades autónomas"
+    ],
+    "correct_answer": "Filtran automáticamente currículums según criterios predefinidos y realizan evaluaciones preliminares",
+    "explanation": "Según el temario, los ATS con IA filtran automáticamente los currículums basándose en criterios predefinidos y algunos realizan evaluaciones preliminares, como pruebas de habilidades técnicas o de personalidad.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 7,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q8",
+    "type": "single_choice",
+    "question": "¿Qué evalúan las plataformas de entrevistas por vídeo automatizadas con IA además de las respuestas verbales del candidato?",
+    "options": [
+      "Aspectos como el lenguaje corporal, el tono de voz, la expresión facial y rasgos emocionales",
+      "Únicamente la antigüedad laboral y el código postal del candidato",
+      "El saldo de la cuenta bancaria y la situación fiscal del aspirante",
+      "El número de publicaciones guardadas en portales de empleo agregadores"
+    ],
+    "correct_answer": "Aspectos como el lenguaje corporal, el tono de voz, la expresión facial y rasgos emocionales",
+    "explanation": "Las entrevistas virtuales y automatizadas por vídeo con IA analizan las respuestas y también elementos como el lenguaje corporal, el tono de voz, la expresión facial y el análisis de sentimientos.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 8,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q9",
+    "type": "single_choice",
+    "question": "¿Cuáles son dos de los principales desafíos o riesgos éticos asociados al uso de la IA en la búsqueda de empleo según el temario?",
+    "options": [
+      "La privacidad de los datos y la transparencia algorítmica",
+      "La imposibilidad de acceder a ofertas desde dispositivos móviles",
+      "La eliminación de las entrevistas de trabajo presenciales",
+      "La prohibición de utilizar portales de empleo públicos"
+    ],
+    "correct_answer": "La privacidad de los datos y la transparencia algorítmica",
+    "explanation": "El temario destaca expresamente la privacidad de los datos y la transparencia en los algoritmos de selección como desafíos y consideraciones éticas clave del uso de la IA en la búsqueda de empleo.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 9,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q10",
+    "type": "single_choice",
+    "question": "¿Qué implica la primera fase de \"Identificación del perfil profesional\" al analizar y seleccionar ofertas de empleo?",
+    "options": [
+      "Evaluar competencias técnicas y blandas, intereses personales en el sector y objetivos profesionales a corto y largo plazo",
+      "Enviar el mismo currículum genérico a todas las ofertas publicadas sin clasificarlas",
+      "Solicitar únicamente puestos en el sector turístico fuera de la Unión Europea",
+      "Esperar la retroalimentación de las empresas antes de definir objetivos profesionales"
+    ],
+    "correct_answer": "Evaluar competencias técnicas y blandas, intereses personales en el sector y objetivos profesionales a corto y largo plazo",
+    "explanation": "La identificación del perfil profesional consiste en evaluar las habilidades técnicas y blandas, conocer los intereses personales dentro del campo de estudio y definir objetivos a corto y largo plazo.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 10,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q11",
+    "type": "single_choice",
+    "question": "¿Qué criterios se mencionan para clasificar las ofertas de empleo durante la fase de búsqueda?",
+    "options": [
+      "Nivel de experiencia requerido, tipo de contrato, ubicación y sector",
+      "Color corporativo de la web, número de seguidores en X y antigüedad del dominio",
+      "Idioma del Pasaporte de Lenguas, tamaño del archivo del CV y hora de publicación",
+      "Número de rondas de entrevistas, nombre del reclutador y tipo de ATS"
+    ],
+    "correct_answer": "Nivel de experiencia requerido, tipo de contrato, ubicación y sector",
+    "explanation": "El temario indica que, tras acudir a las fuentes de ofertas, estas se clasifican según el nivel de experiencia requerido, el tipo de contrato, la ubicación y el sector.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 11,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q12",
+    "type": "single_choice",
+    "question": "¿Qué datos sensibles se recomienda evitar publicar al compartir información personal y profesional en línea?",
+    "options": [
+      "Direcciones, números de teléfono o información financiera",
+      "Proyectos académicos de FP y certificaciones relevantes",
+      "Reflexiones sobre la industria y artículos del sector",
+      "Habilidades técnicas y logros en prácticas profesionales"
+    ],
+    "correct_answer": "Direcciones, números de teléfono o información financiera",
+    "explanation": "Al gestionar la información compartida en línea para proteger la privacidad, el temario recomienda ser selectivo y evitar publicar datos sensibles como direcciones, números de teléfono o información financiera.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 12,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q13",
+    "type": "single_choice",
+    "question": "¿Qué normativas de protección de datos y derechos digitales se mencionan en el temario?",
+    "options": [
+      "El RGPD (GDPR) y la LOPDGDD",
+      "El Marco Común Europeo de Referencia (MCER) y EURES",
+      "La Ley de Prevención de Riesgos Laborales y el Estatuto de los Trabajadores",
+      "El Reglamento de Mercados Digitales y la Carta Social Europea"
+    ],
+    "correct_answer": "El RGPD (GDPR) y la LOPDGDD",
+    "explanation": "El temario recoge el Reglamento General de Protección de Datos (GDPR/RGPD) y la LOPDGDD, mencionando derechos como los de acceso, rectificación o eliminación de datos.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 13,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q14",
+    "type": "single_choice",
+    "question": "¿Qué características debe tener la foto profesional de un perfil de LinkedIn según los elementos clave de la marca personal?",
+    "options": [
+      "Una imagen de calidad, vestimenta adecuada y un fondo neutro",
+      "Un retrato informal en grupo y con efectos de filtro llamativos",
+      "Una fotografía tomada a distancia con fondo de paisaje urbano",
+      "Una imagen sin vestimenta profesional y con iluminación de estudio de color rojo"
+    ],
+    "correct_answer": "Una imagen de calidad, vestimenta adecuada y un fondo neutro",
+    "explanation": "Dentro de los elementos del perfil profesional en LinkedIn, el temario especifica que la foto profesional debe ser una imagen de calidad, con vestimenta adecuada y un fondo neutro.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 14,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q15",
+    "type": "single_choice",
+    "question": "¿Qué plataformas se citan para consultar opiniones de empleados y ex-empleados al evaluar la cultura de una empresa?",
+    "options": [
+      "Glassdoor, Indeed y Comparably, además de LinkedIn",
+      "Infoempleo, Jooble y FP Conecta",
+      "Xing, Dropbox Paper y OneDrive",
+      "SEPE, Fundae y Empléate"
+    ],
+    "correct_answer": "Glassdoor, Indeed y Comparably, además de LinkedIn",
+    "explanation": "El temario señala que sitios como Glassdoor, Indeed y Comparably permiten ver comentarios de empleados actuales y anteriores, y que LinkedIn también permite conectar y consultar directamente.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 15,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q16",
+    "type": "single_choice",
+    "question": "¿Cómo se describe la cultura de Netflix en el apartado de ejemplos de cultura organizacional del temario?",
+    "options": [
+      "Se basa en la \"Libertad y Responsabilidad\", enfatizando la confianza en los empleados y la transparencia",
+      "Se centra en el programa \"20% time\" para que los empleados dediquen parte de su tiempo a proyectos personales",
+      "Se enfoca principalmente en la tarifa \"Compromiso\" y en planes contra la vulnerabilidad energética",
+      "Se organiza mediante ciclos de sprints con revisión diaria obligatoria en oficina"
+    ],
+    "correct_answer": "Se basa en la \"Libertad y Responsabilidad\", enfatizando la confianza en los empleados y la transparencia",
+    "explanation": "El temario explica que la cultura de Netflix se fundamenta en la \"Libertad y Responsabilidad\", promoviendo la confianza, la transparencia, la toma de decisiones de los equipos y la honestidad.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 16,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q17",
+    "type": "single_choice",
+    "question": "¿Qué técnica de reclutamiento consiste en observar y evaluar a los candidatos en situaciones simuladas que reflejan las condiciones del trabajo real?",
+    "options": [
+      "Assessment centers",
+      "Inbound recruiting",
+      "Análisis predictivo de rotación",
+      "Seguimiento en 24 horas"
+    ],
+    "correct_answer": "Assessment centers",
+    "explanation": "Dentro del reclutamiento basado en competencias, los assessment centers se utilizan para observar y evaluar a los candidatos en situaciones simuladas que reflejan condiciones reales de trabajo.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 17,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q18",
+    "type": "single_choice",
+    "question": "¿En qué principio se basan las entrevistas conductuales?",
+    "options": [
+      "En que la conducta pasada es el mejor predictor del desempeño futuro",
+      "En que las preguntas hipotéticas sustituyen cualquier experiencia previa",
+      "En que la vestimenta formal garantiza la adecuación al puesto",
+      "En que los test psicométricos predicen la antigüedad en la empresa"
+    ],
+    "correct_answer": "En que la conducta pasada es el mejor predictor del desempeño futuro",
+    "explanation": "El temario indica que las entrevistas conductuales exploran cómo los candidatos han manejado situaciones en el pasado bajo el principio de que el comportamiento pasado predice el desempeño futuro.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 18,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q19",
+    "type": "single_choice",
+    "question": "¿Qué significan las siglas de la técnica STAR utilizada para estructurar respuestas sobre experiencias pasadas en entrevistas?",
+    "options": [
+      "Situación, Tarea, Acción, Resultado",
+      "Selección, Talento, Actitud, Respuesta",
+      "Sistema, Técnica, Análisis, Retorno",
+      "Síntesis, Trayectoria, Adaptación, Rendimiento"
+    ],
+    "correct_answer": "Situación, Tarea, Acción, Resultado",
+    "explanation": "El método STAR organiza las respuestas detallando la Situación o contexto, la Tarea a realizar, las Acciones emprendidas y el Resultado obtenido.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 19,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q20",
+    "type": "single_choice",
+    "question": "¿Cuál es el objetivo principal de la fase de \"Introducción\" en una entrevista de trabajo?",
+    "options": [
+      "Romper el hielo y establecer una conexión inicial positiva con el entrevistador",
+      "Responder a preguntas conductuales mediante la técnica STAR",
+      "Enviar el correo de agradecimiento posterior a la entrevista",
+      "Evaluar el salario y los beneficios mediante análisis predictivo"
+    ],
+    "correct_answer": "Romper el hielo y establecer una conexión inicial positiva con el entrevistador",
+    "explanation": "El temario define que la introducción busca romper el hielo y generar una conexión inicial positiva mediante puntualidad, vestimenta adecuada, saludo y una breve presentación personal.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 20,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q21",
+    "type": "single_choice",
+    "question": "¿Qué tipo de preguntas en una entrevista plantean escenarios hipotéticos para evaluar la capacidad de resolución de problemas?",
+    "options": [
+      "Preguntas situacionales",
+      "Preguntas conductuales",
+      "Preguntas de cierre administrativo",
+      "Preguntas de validación de endosos"
+    ],
+    "correct_answer": "Preguntas situacionales",
+    "explanation": "Según el temario, las preguntas situacionales plantean escenarios hipotéticos para evaluar cómo resolvería el candidato un problema, a diferencia de las conductuales centradas en experiencias pasadas.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 21,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q22",
+    "type": "single_choice",
+    "question": "¿Dentro de qué margen temporal se recomienda enviar el correo electrónico de agradecimiento y seguimiento tras la entrevista?",
+    "options": [
+      "Dentro de las 24 horas posteriores a la entrevista",
+      "Dentro de los 15 días hábiles posteriores a la entrevista",
+      "Únicamente si la empresa no responde tras un mes",
+      "Antes de realizar la investigación previa sobre la empresa"
+    ],
+    "correct_answer": "Dentro de las 24 horas posteriores a la entrevista",
+    "explanation": "En la conclusión y seguimiento de la entrevista, el temario indica enviar un correo electrónico de agradecimiento dentro de las 24 horas posteriores a la entrevista.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 22,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q23",
+    "type": "single_choice",
+    "question": "¿Qué funcionalidad realiza el \"análisis de sentimientos\" dentro de las herramientas de IA para analizar redes sociales y reputación online?",
+    "options": [
+      "Evalúa el tono general de las publicaciones del candidato en redes sociales",
+      "Comprueba la validez legal del Pasaporte de Lenguas Europass",
+      "Calcula el salario medio de los puestos en el sector TIC",
+      "Sustituye las pruebas técnicas de programación en línea"
+    ],
+    "correct_answer": "Evalúa el tono general de las publicaciones del candidato en redes sociales",
+    "explanation": "El temario explica que el análisis de sentimientos en redes sociales evalúa el tono general de las publicaciones del candidato para aportar una visión más completa de su reputación y personalidad.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 23,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q24",
+    "type": "single_choice",
+    "question": "¿Qué facilita el principio de libre circulación dentro de la Unión Europea (UE)?",
+    "options": [
+      "Que los ciudadanos de los países miembros busquen y realicen empleo en otros estados miembros",
+      "Que los ciudadanos de fuera de la UE trabajen sin ningún permiso ni visado en todos los países",
+      "Que no sea necesario aprender nunca el idioma local del país de destino",
+      "Que todos los países europeos tengan el mismo coste de vida y cultura laboral"
+    ],
+    "correct_answer": "Que los ciudadanos de los países miembros busquen y realicen empleo en otros estados miembros",
+    "explanation": "El temario señala que la libre circulación facilita que los ciudadanos de los Estados miembros busquen empleo y trabajen en otros países de la UE, mientras que los de fuera de la UE requieren permisos o visados según el país.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 24,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q25",
+    "type": "single_choice",
+    "question": "¿Qué centros o países se mencionan en el temario con alta demanda en el sector de Tecnología de la Información y Comunicación (TIC)?",
+    "options": [
+      "Berlín, Dublín y Ámsterdam",
+      "Londres, Frankfurt y Luxemburgo",
+      "Francia e Italia",
+      "Únicamente España y Portugal"
+    ],
+    "correct_answer": "Berlín, Dublín y Ámsterdam",
+    "explanation": "El temario indica una gran demanda en TIC (desarrollo de software, ciberseguridad, análisis de datos e IA) en centros tecnológicos como Berlín, Dublín y Ámsterdam.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 25,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q26",
+    "type": "single_choice",
+    "question": "¿Qué países se citan como ejemplos destacados de alta demanda en el sector de salud y ciencias de la vida?",
+    "options": [
+      "Alemania, el Reino Unido y los Países Bajos",
+      "Francia e Italia en exclusiva",
+      "Luxemburgo y Dinamarca únicamente",
+      "Países fuera de Europa sin convenio sanitario"
+    ],
+    "correct_answer": "Alemania, el Reino Unido y los Países Bajos",
+    "explanation": "El temario señala alta demanda de médicos, enfermeras, farmacéuticos e investigadores biomédicos particularmente en Alemania, el Reino Unido y los Países Bajos.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 26,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q27",
+    "type": "single_choice",
+    "question": "¿Según qué marco de referencia se detalla el nivel de competencia en cada idioma en el Pasaporte de Lenguas Europass?",
+    "options": [
+      "Según el Marco Común Europeo de Referencia para las Lenguas (MCER)",
+      "Según el Reglamento General de Protección de Datos (RGPD)",
+      "Según la matriz de cuatro cuadrantes de Eisenhower",
+      "Según los 17 Objetivos de Desarrollo Sostenible (ODS)"
+    ],
+    "correct_answer": "Según el Marco Común Europeo de Referencia para las Lenguas (MCER)",
+    "explanation": "El Pasaporte de Lenguas Europass permite detallar las competencias lingüísticas indicando el nivel en cada idioma conforme al Marco Común Europeo de Referencia para las Lenguas (MCER).",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 27,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q28",
+    "type": "single_choice",
+    "question": "¿Qué documento de Europass está enfocado en cualificaciones no universitarias, detallando el tipo de formación recibida y las competencias adquiridas?",
+    "options": [
+      "Suplemento al Certificado",
+      "Suplemento al Título/Diploma",
+      "Movilidad Europass",
+      "Pasaporte de Lenguas Europass"
+    ],
+    "correct_answer": "Suplemento al Certificado",
+    "explanation": "El temario precisa que el Suplemento al Certificado es similar al suplemento al título pero se enfoca en cualificaciones no universitarias, detallando la formación recibida y las competencias adquiridas.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 28,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q29",
+    "type": "single_choice",
+    "question": "¿Qué documenta específicamente el componente \"Movilidad Europass\"?",
+    "options": [
+      "Experiencias de aprendizaje y trabajo en otros países europeos, detallando las habilidades y competencias adquiridas",
+      "Los pagos de prestaciones por desempleo tramitados ante el SEPE",
+      "Las evaluaciones de desempeño anónimas realizadas mediante cuestionarios",
+      "La programación de sprints y diagramas de Gantt de proyectos empresariales"
+    ],
+    "correct_answer": "Experiencias de aprendizaje y trabajo en otros países europeos, detallando las habilidades y competencias adquiridas",
+    "explanation": "El temario establece que Movilidad Europass documenta las experiencias de aprendizaje y trabajo en otros países europeos y detalla las habilidades y competencias adquiridas en ellas.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 29,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema1_q30",
+    "type": "single_choice",
+    "question": "¿Qué afirmación sobre la redacción del currículum en un proceso selectivo es correcta según el temario?",
+    "options": [
+      "Debe adaptarse al puesto específico, incluyendo la experiencia relevante y evitando información irrelevante que diluya el impacto",
+      "Debe incluir todos los trabajos realizados a lo largo de la vida sin importar su relevancia para el puesto",
+      "No debe personalizarse nunca para no contradecir el perfil general de LinkedIn",
+      "Debe omitir las competencias adquiridas en prácticas o proyectos relevantes para el puesto"
+    ],
+    "correct_answer": "Debe adaptarse al puesto específico, incluyendo la experiencia relevante y evitando información irrelevante que diluya el impacto",
+    "explanation": "En la autoevaluación y estrategias del temario se indica que incluir información irrelevante distrae al reclutador y diluye el impacto, por lo que conviene adaptar el CV al puesto destacando competencias y experiencias relevantes.",
+    "meta": {
+      "tema": "Tema 1. Los procesos selectivos de empleo: estrategias para la inserción laboral",
+      "original_question_number": 30,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q31",
+    "type": "single_choice",
+    "question": "Según el temario, ¿qué son las competencias personales, sociales y emocionales (habilidades blandas) respecto a las competencias técnicas?",
+    "options": [
+      "Competencias que complementan las habilidades técnicas y pueden desarrollarse mediante formación y práctica",
+      "Rasgos fijos e inmutables de la personalidad que no pueden entrenarse ni mejorarse",
+      "Conocimientos exclusivamente teóricos que sustituyen a las habilidades técnicas del puesto",
+      "Normas internas de la empresa impuestas únicamente a puestos gerenciales"
+    ],
+    "correct_answer": "Competencias que complementan las habilidades técnicas y pueden desarrollarse mediante formación y práctica",
+    "explanation": "El temario señala que las habilidades blandas complementan las competencias técnicas específicas y pueden desarrollarse y perfeccionarse a través de la formación y la práctica.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 31,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q32",
+    "type": "single_choice",
+    "question": "¿Cuál de las siguientes pertenece a la categoría de \"Competencias personales\" según la clasificación del temario?",
+    "options": [
+      "Adaptabilidad",
+      "Empatía",
+      "Trabajo en equipo",
+      "Resolución de conflictos"
+    ],
+    "correct_answer": "Adaptabilidad",
+    "explanation": "El temario clasifica como competencias personales la autoconfianza, la adaptabilidad, la responsabilidad y la gestión del tiempo.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 32,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q33",
+    "type": "single_choice",
+    "question": "¿Cuál de las siguientes pertenece a la categoría de \"Competencias emocionales\" en el temario?",
+    "options": [
+      "Resiliencia",
+      "Trabajo en equipo",
+      "Comunicación efectiva",
+      "Gestión del tiempo"
+    ],
+    "correct_answer": "Resiliencia",
+    "explanation": "El temario incluye dentro de las competencias emocionales la inteligencia emocional, la empatía, la resiliencia y el manejo del estrés.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 33,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q34",
+    "type": "single_choice",
+    "question": "¿Cómo define el temario la \"resiliencia\" dentro de las competencias emocionales?",
+    "options": [
+      "Capacidad para recuperarse ante desafíos y mantener una actitud positiva para conservar un entorno dinámico",
+      "Capacidad para asignar tareas a otros miembros del equipo según su disponibilidad",
+      "Habilidad para elaborar diagramas de Gantt y estimar tiempos de entrega",
+      "Facilidad para evitar cualquier desacuerdo dentro de un grupo de trabajo"
+    ],
+    "correct_answer": "Capacidad para recuperarse ante desafíos y mantener una actitud positiva para conservar un entorno dinámico",
+    "explanation": "El temario define la resiliencia como la capacidad de recuperarse ante desafíos manteniendo una actitud positiva para favorecer un entorno de trabajo dinámico.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 34,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q35",
+    "type": "single_choice",
+    "question": "¿En qué consiste la \"asertividad\" según el temario?",
+    "options": [
+      "En expresar pensamientos, sentimientos, necesidades y derechos de forma clara, directa y respetuosa, sin agredir ni someterse pasivamente",
+      "En imponer las propias opiniones mediante un tono agresivo para evitar ceder ante los demás",
+      "En aceptar cualquier petición externa sin expresar límites para evitar conflictos inmediatos",
+      "En aplazar siempre cualquier conversación hasta que intervenga un supervisor"
+    ],
+    "correct_answer": "En expresar pensamientos, sentimientos, necesidades y derechos de forma clara, directa y respetuosa, sin agredir ni someterse pasivamente",
+    "explanation": "El temario define la asertividad como expresar lo que uno piensa, siente, necesita y sus derechos de manera clara, directa y respetuosa, sin caer ni en la agresividad ni en la pasividad.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 35,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q36",
+    "type": "single_choice",
+    "question": "¿Qué implica la \"toma de decisiones\" según el temario?",
+    "options": [
+      "Elegir entre alternativas identificando el problema o la oportunidad, evaluando opciones, riesgos y beneficios con criterios objetivos y subjetivos",
+      "Tomar decisiones exclusivamente mediante datos numéricos sin considerar opiniones ni valores",
+      "Delegar todas las elecciones relevantes en el resto del equipo para evitar responsabilidades",
+      "Seleccionar siempre la primera opción disponible sin analizar consecuencias"
+    ],
+    "correct_answer": "Elegir entre alternativas identificando el problema o la oportunidad, evaluando opciones, riesgos y beneficios con criterios objetivos y subjetivos",
+    "explanation": "El temario explica que la toma de decisiones consiste en elegir entre alternativas identificando el problema u oportunidad, evaluando opciones, riesgos y beneficios con criterios objetivos y subjetivos.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 36,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q37",
+    "type": "single_choice",
+    "question": "¿Qué acciones concretas se mencionan para practicar la \"escucha activa\" como base de la empatía?",
+    "options": [
+      "Eliminación de distracciones, parafraseo y uso de lenguaje corporal que muestre interés y comprensión",
+      "Interrumpir con frecuencia para corregir errores y emitir juicios rápidos sobre el interlocutor",
+      "Evitar el contacto visual y revisar notificaciones mientras la otra persona habla",
+      "Responder sin confirmar si se ha comprendido el mensaje del hablante"
+    ],
+    "correct_answer": "Eliminación de distracciones, parafraseo y uso de lenguaje corporal que muestre interés y comprensión",
+    "explanation": "El temario detalla que la escucha activa implica eliminar distracciones, parafrasear o resumir lo dicho para confirmar comprensión y emplear lenguaje corporal adecuado.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 37,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q38",
+    "type": "single_choice",
+    "question": "¿Qué herramientas se citan en el temario para practicar la \"autoconciencia emocional\" y la \"autogestión emocional\"?",
+    "options": [
+      "Diario de emociones, reflexión personal, respiración profunda, meditación o mindfulness y pausa reflexiva",
+      "Diagramas de Gantt, regla de los dos minutos y análisis predictivo",
+      "Evaluación entre pares, encuestas de satisfacción y software de nóminas",
+      "Pasaporte de Lenguas, Suplemento al Certificado y portafolio online"
+    ],
+    "correct_answer": "Diario de emociones, reflexión personal, respiración profunda, meditación o mindfulness y pausa reflexiva",
+    "explanation": "El temario indica el diario de emociones y la reflexión personal para la autoconciencia emocional, y técnicas como respiración profunda, meditación, yoga o pausa reflexiva para la autogestión emocional.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 38,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q39",
+    "type": "single_choice",
+    "question": "¿En qué consiste el \"uso del Yo\" en la comunicación asertiva?",
+    "options": [
+      "En hablar desde la propia perspectiva utilizando frases en primera persona para expresar pensamientos y sentimientos sin culpar ni acusar",
+      "En dirigirse siempre al interlocutor en segunda persona señalando sus defectos de forma directa",
+      "En hablar en nombre de todo el equipo sin expresar sentimientos personales",
+      "En evitar formular necesidades propias para no generar malentendidos"
+    ],
+    "correct_answer": "En hablar desde la propia perspectiva utilizando frases en primera persona para expresar pensamientos y sentimientos sin culpar ni acusar",
+    "explanation": "El temario señala que usar declaraciones en primera persona (como \"Me siento...\" o \"Yo siento...\") evita que el mensaje se perciba como un ataque o acusación.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 39,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q40",
+    "type": "single_choice",
+    "question": "¿En qué consiste la técnica de \"repetición asertiva\" o \"técnica del disco rayado\"?",
+    "options": [
+      "En repetir calmada y persistentemente el mensaje o la petición sin desviarse ante la presión o manipulación",
+      "En aplazar la respuesta hasta el día siguiente para reflexionar con calma",
+      "En ceder ante la petición del interlocutor para mantener la armonía",
+      "En utilizar el humor para rebajar la tensión de una crítica"
+    ],
+    "correct_answer": "En repetir calmada y persistentemente el mensaje o la petición sin desviarse ante la presión o manipulación",
+    "explanation": "Según el temario, la repetición asertiva o técnica del disco rayado consiste en repetir de forma calmada y persistente el mensaje o decisión sin desviarse, especialmente ante presión o manipulación.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 40,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q41",
+    "type": "single_choice",
+    "question": "¿Cuándo resulta especialmente útil la \"técnica del aplazamiento\" dentro de la comunicación asertiva?",
+    "options": [
+      "Cuando se necesita tiempo para responder a una solicitud o situación y así hacerlo de manera más reflexiva y asertiva",
+      "Cuando se desea rechazar una propuesta repitiendo la misma frase cinco veces seguidas",
+      "Cuando se busca evaluar el desempeño de los compañeros mediante un cuestionario anónimo",
+      "Cuando se pretende eliminar notificaciones no esenciales del móvil"
+    ],
+    "correct_answer": "Cuando se necesita tiempo para responder a una solicitud o situación y así hacerlo de manera más reflexiva y asertiva",
+    "explanation": "El temario explica que la técnica del aplazamiento permite tomarse un respiro cuando se necesita tiempo antes de responder, facilitando una respuesta reflexiva y asertiva.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 41,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q42",
+    "type": "single_choice",
+    "question": "En el caso práctico de Laura y su jefe Carlos sobre quedarse más tarde por un proyecto urgente, ¿qué caracteriza a la respuesta asertiva?",
+    "options": [
+      "Comunica con claridad y respeto sus límites por un compromiso personal inaplazable y propone una alternativa colaborativa",
+      "Responde de forma dubitativa (\"no estoy segura... podría intentarlo\") generando ambigüedad y sobrecarga",
+      "Rechaza la petición gritando y culpando a Carlos por la mala planificación",
+      "Acepta quedarse sin comentar su compromiso personal y acumula resentimiento"
+    ],
+    "correct_answer": "Comunica con claridad y respeto sus límites por un compromiso personal inaplazable y propone una alternativa colaborativa",
+    "explanation": "En el caso práctico, la respuesta asertiva expresa de forma clara y respetuosa el límite por el compromiso personal y ofrece alternativas (como buscar otra solución o apoyo del equipo), mientras que la respuesta pasiva genera malentendidos y sobrecarga.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 42,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q43",
+    "type": "single_choice",
+    "question": "¿Qué requiere la \"toma de decisiones basada en valores\" según el temario?",
+    "options": [
+      "Que las decisiones se alineen con los valores personales y organizacionales para mantener coherencia, integridad y confianza",
+      "Que se ignoren los valores de la organización para priorizar únicamente los resultados a corto plazo",
+      "Que se tome la decisión sin consultar a otras personas ni evaluar alternativas",
+      "Que se basen exclusivamente en criterios subjetivos sin datos"
+    ],
+    "correct_answer": "Que las decisiones se alineen con los valores personales y organizacionales para mantener coherencia, integridad y confianza",
+    "explanation": "El temario señala que alinear las decisiones con los valores personales y organizacionales asegura coherencia, mantiene la integridad y fortalece la confianza y transparencia.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 43,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q44",
+    "type": "single_choice",
+    "question": "¿Qué implica \"delegar tareas de manera efectiva\" como parte del liderazgo según el temario?",
+    "options": [
+      "Identificar las capacidades de los miembros del equipo y proporcionarles el apoyo necesario para completar sus responsabilidades",
+      "Asignar todas las tareas difíciles sin ofrecer orientación ni comprobar los recursos disponibles",
+      "Evitar delegar ninguna tarea para controlar personalmente cada detalle del proyecto",
+      "Delegar únicamente las tareas agradables de poco impacto inmediato"
+    ],
+    "correct_answer": "Identificar las capacidades de los miembros del equipo y proporcionarles el apoyo necesario para completar sus responsabilidades",
+    "explanation": "El temario indica que delegar efectivamente supone identificar las capacidades de cada miembro del equipo y brindarles el apoyo adecuado para que cumplan sus responsabilidades con éxito.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 44,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q45",
+    "type": "single_choice",
+    "question": "¿Qué tres bloques estructuran la planificación, diseño y organización del contenido para una comunicación efectiva?",
+    "options": [
+      "Planificación, diseño y organización",
+      "Introducción, nudo y desenlace",
+      "Formación, tormenta y normalización",
+      "Empatizar, definir y prototipar"
+    ],
+    "correct_answer": "Planificación, diseño y organización",
+    "explanation": "El temario estructura las técnicas de preparación y presentación del contenido en tres apartados: planificación, diseño y organización.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 45,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q46",
+    "type": "single_choice",
+    "question": "¿Qué aspectos forman parte de la \"planificación\" del contenido en el temario?",
+    "options": [
+      "Definición de objetivos, conocimiento de la audiencia e investigación y recolección de información",
+      "Uso de viñetas, elección de tipografías y colocación de gráficos en el texto",
+      "Revisión ortográfica, control del tono de voz y proxémica",
+      "Evaluación entre pares, feedback anónimo y reuniones de retroalimentación"
+    ],
+    "correct_answer": "Definición de objetivos, conocimiento de la audiencia e investigación y recolección de información",
+    "explanation": "Según el temario, la planificación del contenido comprende definir objetivos (informar, persuadir, entretener), conocer a la audiencia e investigar y recolectar información.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 46,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q47",
+    "type": "single_choice",
+    "question": "¿Qué elementos se mencionan dentro de la \"organización\" del contenido?",
+    "options": [
+      "Uso de elementos visuales, claridad y concisión, y revisión y edición",
+      "Selección de miembros, asignación de roles y establecimiento de normas",
+      "Estimación por analogía, técnica Delphi y planes de contingencia",
+      "Repetición asertiva, técnica del aplazamiento y negativa asertiva"
+    ],
+    "correct_answer": "Uso de elementos visuales, claridad y concisión, y revisión y edición",
+    "explanation": "El temario incluye en la organización del contenido el empleo de elementos visuales (gráficos, imágenes, diagramas), la claridad y concisión, y la revisión y edición (gramática, ortografía y coherencia).",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 47,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q48",
+    "type": "single_choice",
+    "question": "¿Qué se recomienda respecto a la jerga o tecnicismos en la expresión oral en \"entornos profesionales\"?",
+    "options": [
+      "Utilizar un lenguaje preciso y evitar la jerga o los tecnicismos innecesarios que la audiencia podría no entender",
+      "Emplear abundantes tecnicismos en cualquier circunstancia para aparentar mayor formalidad",
+      "Utilizar siempre un tono coloquial y bromas frecuentes independientemente de la cultura organizacional",
+      "Evitar la preparación previa para improvisar durante las reuniones y negociaciones"
+    ],
+    "correct_answer": "Utilizar un lenguaje preciso y evitar la jerga o los tecnicismos innecesarios que la audiencia podría no entender",
+    "explanation": "En entornos profesionales, el temario recomienda ser claro, conciso y respetuoso, usando un lenguaje preciso y evitando jerga o tecnicismos que la audiencia pudiera no comprender.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 48,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q49",
+    "type": "single_choice",
+    "question": "¿Cómo se denomina el elemento de la comunicación no verbal referido al uso del espacio?",
+    "options": [
+      "Proxémica",
+      "Parafraseo",
+      "Batching",
+      "Disrupción"
+    ],
+    "correct_answer": "Proxémica",
+    "explanation": "El temario enumera dentro de la comunicación no verbal el lenguaje corporal, las expresiones faciales, el contacto visual, la proxémica (uso del espacio) y la apariencia y vestimenta.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 49,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q50",
+    "type": "single_choice",
+    "question": "¿Qué ocurre si existe incongruencia entre la comunicación verbal y la comunicación no verbal?",
+    "options": [
+      "Puede confundir al receptor y afectar la credibilidad del mensaje",
+      "Mejora automáticamente la persuasión y la claridad del discurso",
+      "Sustituye la necesidad de revisar la gramática y la ortografía",
+      "Acelera el paso de la etapa de formación a la de desempeño"
+    ],
+    "correct_answer": "Puede confundir al receptor y afectar la credibilidad del mensaje",
+    "explanation": "El temario advierte que las incongruencias entre lo verbal y lo no verbal (como decir algo positivo con un tono o gesto negativo) confunden al receptor y afectan la credibilidad.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 50,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q51",
+    "type": "single_choice",
+    "question": "¿Cuáles son las cinco etapas del desarrollo de un equipo de trabajo en el orden indicado en el temario?",
+    "options": [
+      "Formación, tormenta, normalización, desempeño y disolución",
+      "Tormenta, formación, desempeño, normalización y disolución",
+      "Planificación, ejecución, control, cierre y evaluación",
+      "Empatizar, definir, idear, prototipar y testear"
+    ],
+    "correct_answer": "Formación, tormenta, normalización, desempeño y disolución",
+    "explanation": "El temario detalla que el desarrollo de un equipo pasa por formación, tormenta, normalización, desempeño y disolución.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 51,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q52",
+    "type": "single_choice",
+    "question": "¿Qué etapa del desarrollo de un equipo se caracteriza por el enfrentamiento o discusión de ideas, la resolución de conflictos mediante mecanismos y reglas claras, y el desarrollo de normas y procedimientos?",
+    "options": [
+      "Tormenta",
+      "Formación",
+      "Normalización",
+      "Disolución"
+    ],
+    "correct_answer": "Tormenta",
+    "explanation": "Durante la etapa de tormenta se producen discusiones o enfrentamientos de ideas y se establecen mecanismos de resolución de conflictos, normas y procedimientos.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 52,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q53",
+    "type": "single_choice",
+    "question": "¿Qué ocurre en la etapa de \"disolución\" de un equipo de trabajo?",
+    "options": [
+      "Se finalizan las tareas tras alcanzar los objetivos, se evalúa y da retroalimentación, y se documenta o retiene el conocimiento",
+      "Se seleccionan los miembros del equipo y se asignan por primera vez los roles",
+      "Surgen los primeros desacuerdos sobre los procedimientos de trabajo",
+      "Se reemplazan las reuniones periódicas por notificaciones automáticas"
+    ],
+    "correct_answer": "Se finalizan las tareas tras alcanzar los objetivos, se evalúa y da retroalimentación, y se documenta o retiene el conocimiento",
+    "explanation": "En la disolución, una vez logrados los objetivos, se cierran las tareas, se evalúa y ofrece retroalimentación, y se documenta y conserva el conocimiento adquirido para futuras iniciativas.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 53,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q54",
+    "type": "single_choice",
+    "question": "¿Cuáles son \"las 5C del trabajo en equipo\" según el temario?",
+    "options": [
+      "Comunicación, coordinación, confianza, compromiso y colaboración",
+      "Claridad, concisión, coherencia, creatividad y control",
+      "Constancia, calma, cooperación, consenso y competencia",
+      "Capacitación, cobertura, criterio, cambio y cierre"
+    ],
+    "correct_answer": "Comunicación, coordinación, confianza, compromiso y colaboración",
+    "explanation": "El temario define las 5C del trabajo en equipo como comunicación, coordinación, confianza, compromiso y colaboración.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 54,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q55",
+    "type": "single_choice",
+    "question": "¿Qué herramientas se citan en el temario específicamente dentro de \"Gestión de proyectos\"?",
+    "options": [
+      "Trello, Asana y Monday.com",
+      "Slack, Microsoft Teams y Zoom",
+      "Google Drive, Dropbox y OneDrive",
+      "15Five, Lattice y Google Forms"
+    ],
+    "correct_answer": "Trello, Asana y Monday.com",
+    "explanation": "El temario clasifica Trello, Asana y Monday.com como herramientas colaborativas de gestión de proyectos, diferenciándolas de las de comunicación, edición documental o compartición de archivos.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 55,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q56",
+    "type": "single_choice",
+    "question": "¿Qué método de evaluación de la participación consiste en que los miembros del equipo valoren las contribuciones de sus compañeros?",
+    "options": [
+      "Evaluación entre pares (peer review)",
+      "Autoevaluación",
+      "Evaluación del supervisor",
+      "Evaluación basada en objetivos"
+    ],
+    "correct_answer": "Evaluación entre pares (peer review)",
+    "explanation": "El temario explica que la evaluación entre pares (peer review) consiste en que los propios miembros del equipo evalúan las contribuciones de sus compañeros aportando una perspectiva interna.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 56,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q57",
+    "type": "single_choice",
+    "question": "Según el método Eisenhower, ¿qué se debe hacer con las tareas del \"Cuadrante 2\" (importantes, pero no urgentes)?",
+    "options": [
+      "Planificarlas",
+      "Hacerlas de inmediato (\"hacer ahora\")",
+      "Delegarlas",
+      "Eliminarlas"
+    ],
+    "correct_answer": "Planificarlas",
+    "explanation": "En la matriz de Eisenhower, el Cuadrante 1 (urgente e importante) se hace ahora; el Cuadrante 2 (importante pero no urgente) se planifica; el Cuadrante 3 (urgente pero no importante) se delega; y el Cuadrante 4 (ni urgente ni importante) se elimina.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 57,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q58",
+    "type": "single_choice",
+    "question": "En el método ABCDE de priorización, ¿qué representan las tareas de tipo \"C\"?",
+    "options": [
+      "Tareas agradables, pero con poco impacto inmediato",
+      "Tareas cruciales con consecuencias graves si no se completan",
+      "Tareas que se pueden delegar",
+      "Tareas que se pueden eliminar"
+    ],
+    "correct_answer": "Tareas agradables, pero con poco impacto inmediato",
+    "explanation": "El temario define las tareas C como agradables pero de escaso impacto inmediato, mientras que las A son cruciales con consecuencias graves, las B importantes pero menos urgentes, las D delegables y las E eliminables.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 58,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q59",
+    "type": "single_choice",
+    "question": "¿Cómo funciona la \"Técnica Pomodoro\" y la \"Regla de los dos minutos\" según el temario?",
+    "options": [
+      "Pomodoro trabaja en intervalos de 25 minutos con pausas de 5 minutos (y 15–30 minutos tras 4 pomodoros); la regla de los dos minutos hace de inmediato tareas que llevan 2 minutos o menos",
+      "Pomodoro trabaja en bloques de 90 minutos con pausas de 45 minutos; la regla de los dos minutos pospone todas las tareas breves al final del día",
+      "Pomodoro agrupa tareas distintas cada dos minutos; la regla de los dos minutos delega cualquier tarea de menos de dos horas",
+      "Ambas técnicas consisten en revisar el correo electrónico cada dos minutos durante una hora"
+    ],
+    "correct_answer": "Pomodoro trabaja en intervalos de 25 minutos con pausas de 5 minutos (y 15–30 minutos tras 4 pomodoros); la regla de los dos minutos hace de inmediato tareas que llevan 2 minutos o menos",
+    "explanation": "El temario describe la técnica Pomodoro con intervalos de 25 minutos de trabajo y 5 de pausa (15–30 minutos cada 4 pomodoros) y la regla de los dos minutos como hacer de inmediato lo que tome dos minutos o menos.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 59,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema2_q60",
+    "type": "single_choice",
+    "question": "¿Qué métodos o herramientas se citan para la \"Planificación y programación\" del tiempo en la gestión de proyectos?",
+    "options": [
+      "Diagramas de Gantt, identificación de tareas críticas, estimación por analogía y técnica Delphi",
+      "Únicamente el diario de emociones y la técnica del disco rayado",
+      "Solo el Pasaporte de Lenguas Europass y la evaluación entre pares",
+      "La creación de perfiles en Xing y el uso de hashtags en X"
+    ],
+    "correct_answer": "Diagramas de Gantt, identificación de tareas críticas, estimación por analogía y técnica Delphi",
+    "explanation": "En la planificación y programación de proyectos, el temario menciona utilizar diagramas de Gantt, identificar tareas críticas que afectan el tiempo total y emplear estimación por analogía o técnica Delphi para estimar tiempos y recursos.",
+    "meta": {
+      "tema": "Tema 2. Competencias personales, sociales y emocionales: estrategias para la mejora de la empleabilidad",
+      "original_question_number": 60,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q61",
+    "type": "single_choice",
+    "question": "¿Qué implica la modernización del sector productivo y qué criterios deben integrarse para asegurar la sostenibilidad según el temario?",
+    "options": [
+      "Implica digitalización, tecnologías avanzadas y metodologías ágiles, integrando criterios ambientales, sociales y de gobernanza (ESG)",
+      "Implica eliminar la digitalización para mantener únicamente métodos tradicionales y evitar cambios",
+      "Se limita a reducir costes mediante la eliminación del trabajo en equipo y de la formación continua",
+      "Requiere centrarse exclusivamente en beneficios a corto plazo sin considerar el impacto ambiental ni social"
+    ],
+    "correct_answer": "Implica digitalización, tecnologías avanzadas y metodologías ágiles, integrando criterios ambientales, sociales y de gobernanza (ESG)",
+    "explanation": "El temario señala que la modernización del sector productivo conlleva digitalización, tecnologías avanzadas y metodologías ágiles, y que la sostenibilidad requiere integrar criterios ambientales, sociales y de gobernanza (ESG).",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 61,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q62",
+    "type": "single_choice",
+    "question": "¿Cuál es la diferencia fundamental entre creatividad e innovación según el temario?",
+    "options": [
+      "La creatividad es la capacidad de generar ideas nuevas y originales, mientras que la innovación es implementar esas ideas de forma práctica para crear valor real",
+      "La creatividad consiste en implementar soluciones ya existentes y la innovación en soñar ideas sin aplicación práctica",
+      "La creatividad se aplica solo a empresas y la innovación solo a obras artísticas",
+      "Ambos términos son idénticos y designan exactamente la misma fase del proceso"
+    ],
+    "correct_answer": "La creatividad es la capacidad de generar ideas nuevas y originales, mientras que la innovación es implementar esas ideas de forma práctica para crear valor real",
+    "explanation": "El temario establece que la creatividad genera ideas novedosas y originales, mientras que la innovación las transforma e implementa de manera práctica para producir un valor real y tangible.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 62,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q63",
+    "type": "single_choice",
+    "question": "¿Qué significa el \"pensamiento divergente\" como elemento característico de la creatividad?",
+    "options": [
+      "Explorar varias soluciones posibles en lugar de enfocarse en una sola respuesta",
+      "Generar una gran cantidad de ideas en poco tiempo únicamente de forma individual",
+      "Aplicar de inmediato un modelo de negocio ya probado sin modificarlo",
+      "Evaluar el flujo de caja y los presupuestos de una startup"
+    ],
+    "correct_answer": "Explorar varias soluciones posibles en lugar de enfocarse en una sola respuesta",
+    "explanation": "El temario define el pensamiento divergente como la capacidad de explorar múltiples soluciones posibles en vez de centrarse en una única respuesta.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 63,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q64",
+    "type": "single_choice",
+    "question": "¿Qué tipo de creatividad se centra en la resolución de problemas prácticos y específicos con un enfoque en la efectividad y utilidad?",
+    "options": [
+      "Creatividad aplicada",
+      "Creatividad artística",
+      "Creatividad científica",
+      "Creatividad individual"
+    ],
+    "correct_answer": "Creatividad aplicada",
+    "explanation": "Dentro de los tipos de creatividad, el temario explica que la creatividad aplicada se orienta a resolver problemas prácticos y específicos enfocándose en la utilidad y efectividad.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 64,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q65",
+    "type": "single_choice",
+    "question": "¿Qué elemento de la innovación implica que esta debe ser económicamente sostenible y factible a largo plazo?",
+    "options": [
+      "Viabilidad",
+      "Disrupción",
+      "Fluidez",
+      "Sensibilidad para detectar problemas"
+    ],
+    "correct_answer": "Viabilidad",
+    "explanation": "Entre los elementos característicos de la innovación, el temario define la viabilidad como la condición de ser económicamente sostenible y factible a largo plazo.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 65,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q66",
+    "type": "single_choice",
+    "question": "¿En qué consiste la \"innovación organizacional\"?",
+    "options": [
+      "En cambios en la estructura, cultura o gestión de una empresa que mejoran su funcionamiento y capacidad de generar valor",
+      "En mejoras pequeñas y continuas en los envases de un producto ya existente",
+      "En el lanzamiento de una campaña en redes sociales mediante hashtags",
+      "En la realización de un test de personalidad para el autoanálisis"
+    ],
+    "correct_answer": "En cambios en la estructura, cultura o gestión de una empresa que mejoran su funcionamiento y capacidad de generar valor",
+    "explanation": "El temario define la innovación organizacional como los cambios en la estructura, cultura o gestión empresarial orientados a mejorar el funcionamiento y la generación de valor.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 66,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q67",
+    "type": "single_choice",
+    "question": "¿En qué consiste la \"innovación incremental\"?",
+    "options": [
+      "En mejoras pequeñas y continuas en productos, servicios o procesos existentes",
+      "En cambios radicales que transforman por completo el mercado o la industria",
+      "En la creación de una empresa nueva desde cero sin relación con lo existente",
+      "En la eliminación de todos los protocolos internos de una organización"
+    ],
+    "correct_answer": "En mejoras pequeñas y continuas en productos, servicios o procesos existentes",
+    "explanation": "El temario diferencia la innovación incremental —mejoras pequeñas y continuas en productos, servicios o procesos existentes— de la disruptiva, que introduce cambios radicales que transforman el mercado o industria.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 67,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q68",
+    "type": "single_choice",
+    "question": "¿Cómo se define el \"intraemprendimiento\" en el temario?",
+    "options": [
+      "Aplicación de habilidades emprendedoras dentro de una organización existente para mejorar productos, servicios o procesos internos y sostener la competitividad",
+      "Creación de una empresa nueva fuera de cualquier organización para explotar un mercado exterior",
+      "Contratación de consultoras externas para auditar los estados financieros",
+      "Sustitución de los equipos de trabajo por sistemas automáticos de selección"
+    ],
+    "correct_answer": "Aplicación de habilidades emprendedoras dentro de una organización existente para mejorar productos, servicios o procesos internos y sostener la competitividad",
+    "explanation": "El temario explica que el intraemprendimiento consiste en aplicar habilidades emprendedoras dentro de una empresa ya establecida para mejorar procesos, productos o servicios internos y favorecer la sostenibilidad y competitividad.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 68,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q69",
+    "type": "single_choice",
+    "question": "¿Qué beneficios se señalan al fomentar la innovación en la formación profesional?",
+    "options": [
+      "Adaptabilidad al cambio, desarrollo de habilidades críticas, mejora de la competitividad, preparación para el futuro y fomento del emprendimiento",
+      "Reducción de la necesidad de colaborar con otras personas o aprender nuevas metodologías",
+      "Sustitución de la experiencia práctica por la memorización de términos técnicos",
+      "Garantía de éxito en el primer intento sin necesidad de resiliencia"
+    ],
+    "correct_answer": "Adaptabilidad al cambio, desarrollo de habilidades críticas, mejora de la competitividad, preparación para el futuro y fomento del emprendimiento",
+    "explanation": "El temario enumera cinco elementos clave que conviene fomentar en la formación profesional: adaptabilidad al cambio, desarrollo de habilidades críticas, mejora de la competitividad, preparación para el futuro y fomento del emprendimiento.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 69,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q70",
+    "type": "single_choice",
+    "question": "¿Cuáles son las cinco etapas de la metodología \"Design Thinking\" según el temario?",
+    "options": [
+      "Empatizar, definir, idear, prototipar y testear",
+      "Construir, medir, aprender, validar y escalar",
+      "Planificar, diseñar, organizar, revisar y publicar",
+      "Formar, normalizar, desempeñar, evaluar y disolver"
+    ],
+    "correct_answer": "Empatizar, definir, idear, prototipar y testear",
+    "explanation": "El temario indica expresamente que Design Thinking es un enfoque centrado en el usuario dividido en cinco etapas: empatizar, definir, idear, prototipar y testear.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 70,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q71",
+    "type": "single_choice",
+    "question": "¿En qué se centra la metodología \"Lean Startup\" según el temario?",
+    "options": [
+      "En la creación rápida y eficiente de productos mediante ciclos cortos de construir, medir y aprender para validar ideas con clientes reales y reducir riesgos",
+      "En la elaboración de un plan financiero quinquenal antes de hablar con clientes",
+      "En la organización de reuniones diarias de pie sin realizar pruebas con usuarios",
+      "En la evaluación anónima entre pares al final de un proyecto académico"
+    ],
+    "correct_answer": "En la creación rápida y eficiente de productos mediante ciclos cortos de construir, medir y aprender para validar ideas con clientes reales y reducir riesgos",
+    "explanation": "El temario explica que Lean Startup impulsa la creación rápida y eficiente de productos a través de ciclos cortos donde se construye, mide y aprende continuamente para validar ideas con clientes reales y reducir riesgos.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 71,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q72",
+    "type": "single_choice",
+    "question": "¿Cómo gestiona los proyectos complejos \"Scrum\" y las metodologías ágiles según el temario?",
+    "options": [
+      "Mediante ciclos cortos de trabajo llamados sprints, con revisiones periódicas, adaptaciones y retroalimentación frecuente",
+      "Mediante un único ciclo largo sin revisiones hasta la entrega final del producto",
+      "Mediante la prohibición de cambiar ideas o ajustar el proyecto durante su desarrollo",
+      "Mediante la asignación de un único rol sin colaboración ni autoorganización"
+    ],
+    "correct_answer": "Mediante ciclos cortos de trabajo llamados sprints, con revisiones periódicas, adaptaciones y retroalimentación frecuente",
+    "explanation": "Scrum divide los proyectos complejos en ciclos cortos de trabajo denominados sprints, incorporando revisiones periódicas, adaptaciones y retroalimentación frecuente para ajustar el proyecto en tiempo real.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 72,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q73",
+    "type": "single_choice",
+    "question": "¿Cómo se caracteriza el \"Brainstorming\" como metodología para fomentar la creatividad y el emprendimiento?",
+    "options": [
+      "Generación grupal de ideas libres y sin juicios en poco tiempo para identificar oportunidades y conceptos novedosos",
+      "Análisis contable exhaustivo de presupuestos y flujo de caja de una empresa consolidada",
+      "Validación formal de un prototipo mediante encuestas de satisfacción anónimas",
+      "Redacción de un documento normativo para resolver conflictos laborales"
+    ],
+    "correct_answer": "Generación grupal de ideas libres y sin juicios en poco tiempo para identificar oportunidades y conceptos novedosos",
+    "explanation": "El temario define el brainstorming como una técnica grupal de generación de ideas en poco tiempo que facilita la libre expresión sin juicios para producir soluciones creativas y oportunidades de negocio.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 73,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q74",
+    "type": "single_choice",
+    "question": "¿Qué es el \"Canvas de modelo de negocio\" (Business Model Canvas)?",
+    "options": [
+      "Una herramienta visual y estructurada para diseñar, describir, desafiar y pivotar modelos de negocio",
+      "Un software de videoconferencia para celebrar reuniones a distancia",
+      "Una aplicación de almacenamiento en la nube para compartir archivos",
+      "Un sistema de filtrado automático de currículums mediante palabras clave"
+    ],
+    "correct_answer": "Una herramienta visual y estructurada para diseñar, describir, desafiar y pivotar modelos de negocio",
+    "explanation": "El temario describe el Business Model Canvas como una herramienta visual que permite diseñar, describir, desafiar y pivotar modelos de negocio de manera sencilla y estructurada.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 74,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q75",
+    "type": "single_choice",
+    "question": "¿Qué comprende la competencia emprendedora de \"Gestión financiera\" según el temario?",
+    "options": [
+      "El conocimiento y habilidad para gestionar recursos financieros, incluyendo la elaboración de presupuestos, la gestión de flujo de caja y la búsqueda de financiación",
+      "Únicamente el diseño gráfico de la identidad visual y el logotipo de la marca",
+      "El envío de correos de seguimiento en las 24 horas posteriores a una entrevista",
+      "La traducción de documentos académicos al Marco Común Europeo de Referencia"
+    ],
+    "correct_answer": "El conocimiento y habilidad para gestionar recursos financieros, incluyendo la elaboración de presupuestos, la gestión de flujo de caja y la búsqueda de financiación",
+    "explanation": "El temario define la gestión financiera emprendedora como el manejo de recursos financieros, abarcando elaboración de presupuestos, gestión de flujo de caja y búsqueda de financiación.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 75,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q76",
+    "type": "single_choice",
+    "question": "¿Qué pasos se recomiendan para realizar un \"Autoanálisis de competencias emprendedoras\"?",
+    "options": [
+      "Reflexión personal, evaluación de fortalezas y debilidades, análisis de casos de éxito y fracaso, y establecimiento de metas SMART",
+      "Creación de un perfil en Xing, envío de candidaturas en InfoJobs y solicitud de endosos",
+      "Aplicación de entrevistas conductuales, dinámicas de grupo y pruebas psicométricas a terceros",
+      "Cálculo del índice de masa corporal y registro de pasos diarios"
+    ],
+    "correct_answer": "Reflexión personal, evaluación de fortalezas y debilidades, análisis de casos de éxito y fracaso, y establecimiento de metas SMART",
+    "explanation": "El temario enumera cuatro pasos para el autoanálisis emprendedor: reflexión personal sobre experiencias pasadas, evaluación de fortalezas y debilidades, análisis de casos de éxito y fracaso, y fijación de metas SMART.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 76,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q77",
+    "type": "single_choice",
+    "question": "¿Qué estrategias se mencionan para el \"Desarrollo de competencias y habilidades emprendedoras\"?",
+    "options": [
+      "Formación y educación, mentoría y coaching, experiencia práctica, networking, autoaprendizaje y lectura, y evaluación continua",
+      "Evitar el contacto con otras personas y trabajar exclusivamente de forma aislada",
+      "Limitarse a leer el enunciado de las tareas sin realizar proyectos ni prácticas",
+      "Suspender la revisión de avances para no modificar las estrategias iniciales"
+    ],
+    "correct_answer": "Formación y educación, mentoría y coaching, experiencia práctica, networking, autoaprendizaje y lectura, y evaluación continua",
+    "explanation": "El temario señala que desarrollar competencias emprendedoras es un proceso continuo que incluye formación, mentoría/coaching, experiencia práctica, networking, autoaprendizaje/lectura y evaluación continua.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 77,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q78",
+    "type": "single_choice",
+    "question": "¿Es cierto que la creatividad es una competencia secundaria en el emprendimiento o que la resiliencia no es necesaria porque el éxito se logra en los primeros intentos?",
+    "options": [
+      "No, ambas afirmaciones son falsas según el temario: la creatividad es clave para generar ideas y la resiliencia es necesaria para recuperarse de los fracasos y perseverar",
+      "Sí, ambas afirmaciones son verdaderas según la autoevaluación del temario",
+      "Solo es falsa la afirmación sobre la creatividad, pero el éxito siempre se alcanza en el primer intento",
+      "Solo es falsa la afirmación sobre la resiliencia, ya que la innovación nunca requiere creatividad"
+    ],
+    "correct_answer": "No, ambas afirmaciones son falsas según el temario: la creatividad es clave para generar ideas y la resiliencia es necesaria para recuperarse de los fracasos y perseverar",
+    "explanation": "En la autoevaluación del temario se marca como falso que la creatividad sea secundaria o que no se necesite resiliencia; al contrario, el emprendimiento requiere combinar creatividad e innovación y perseverar ante adversidades y fracasos.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 78,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q79",
+    "type": "single_choice",
+    "question": "¿Cómo favorece el trabajo colaborativo la \"Mejora continua a través del feedback\"?",
+    "options": [
+      "Mediante un ciclo constante de retroalimentación e iteración de prueba y error que permite ajustar y perfeccionar ideas antes de su implementación final",
+      "Imponiendo la primera idea sin permitir sugerencias ni críticas constructivas",
+      "Separando por completo a los miembros del equipo para que no intercambien opiniones",
+      "Eliminando las pruebas previas para acelerar el lanzamiento sin reducir riesgos"
+    ],
+    "correct_answer": "Mediante un ciclo constante de retroalimentación e iteración de prueba y error que permite ajustar y perfeccionar ideas antes de su implementación final",
+    "explanation": "El temario explica que el trabajo colaborativo promueve un ciclo iterativo de prueba y error y retroalimentación continua que refina las ideas, reduce riesgos y aumenta la probabilidad de éxito.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 79,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q80",
+    "type": "single_choice",
+    "question": "¿Qué aporta la \"Diversidad de perspectivas y conocimientos\" en el trabajo colaborativo innovador?",
+    "options": [
+      "Reúne personas con distintas especialidades, experiencias y enfoques, ampliando soluciones y desafiando enfoques tradicionales para crear ideas originales o disruptivas",
+      "Garantiza que todos los miembros piensen exactamente igual y eviten debatir soluciones",
+      "Limita el proyecto a una única disciplina para evitar la interacción entre áreas",
+      "Sustituye la resolución de problemas por la repetición de tareas rutinarias"
+    ],
+    "correct_answer": "Reúne personas con distintas especialidades, experiencias y enfoques, ampliando soluciones y desafiando enfoques tradicionales para crear ideas originales o disruptivas",
+    "explanation": "Según el temario, la interacción entre diferentes disciplinas y experiencias amplía el abanico de soluciones, cuestiona enfoques tradicionales y favorece ideas más originales y disruptivas.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 80,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q81",
+    "type": "single_choice",
+    "question": "¿Qué ejemplo da el temario sobre cómo la competencia digital impulsa la \"Mejora de procesos\"?",
+    "options": [
+      "La integración del Internet de las Cosas (IoT) y la automatización en la producción industrial para dar lugar a fábricas inteligentes con mayor precisión y eficiencia",
+      "La creación de una red de apoyo entre familiares y amigos para resolver conflictos",
+      "La lectura de literatura diversa para practicar la empatía en reuniones",
+      "La organización de un viaje de ocio sin planificar el presupuesto"
+    ],
+    "correct_answer": "La integración del Internet de las Cosas (IoT) y la automatización en la producción industrial para dar lugar a fábricas inteligentes con mayor precisión y eficiencia",
+    "explanation": "El temario cita expresamente la integración de IoT y automatización en la producción industrial, generando fábricas inteligentes más precisas y eficientes, como ejemplo de mejora de procesos mediante la competencia digital.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 81,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q82",
+    "type": "single_choice",
+    "question": "¿Qué ejemplos menciona el temario de \"Nuevos modelos de negocio\" impulsados por la competencia digital?",
+    "options": [
+      "Servicios basados en la nube, modelos de suscripción y plataformas como Uber y Airbnb",
+      "Únicamente tiendas físicas tradicionales sin conexión a internet",
+      "Reuniones presenciales sin herramientas digitales ni gestión de datos",
+      "Contratos de trabajo exclusivamente fuera de la Unión Europea"
+    ],
+    "correct_answer": "Servicios basados en la nube, modelos de suscripción y plataformas como Uber y Airbnb",
+    "explanation": "El temario señala que el conocimiento digital ha dado lugar a modelos en la nube, suscripción y plataformas, citando a Uber y Airbnb como ejemplos de conexión directa entre proveedores y consumidores.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 82,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q83",
+    "type": "single_choice",
+    "question": "¿Qué ejemplos cita el temario sobre la aportación de la competencia digital al \"Fomento de la colaboración y el trabajo en red\"?",
+    "options": [
+      "Plataformas colaborativas como Slack, Trello o GitHub utilizadas por equipos globales para trabajar en proyectos comunes",
+      "Sistemas de evaluación basados únicamente en la antigüedad en el puesto",
+      "Programas de subsidios energéticos para hogares vulnerables",
+      "Certificados de movilidad para estancias lingüísticas"
+    ],
+    "correct_answer": "Plataformas colaborativas como Slack, Trello o GitHub utilizadas por equipos globales para trabajar en proyectos comunes",
+    "explanation": "El temario indica que herramientas como Slack, Trello o GitHub permiten a equipos globales colaborar y trabajar en red independientemente de su ubicación, acelerando la innovación.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 83,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q84",
+    "type": "single_choice",
+    "question": "¿Qué ejemplo da el temario para ilustrar el \"Aprovechamiento de nuevas oportunidades de mercado\" mediante la competencia digital?",
+    "options": [
+      "El uso de análisis predictivo en marketing digital para ajustar campañas en tiempo real, dirigirse a audiencias específicas y maximizar el retorno de la inversión",
+      "La elaboración manual de un diario de emociones en papel",
+      "La realización de un juego de rol en una dinámica de grupo",
+      "La solicitud de un permiso de residencia fuera de la UE"
+    ],
+    "correct_answer": "El uso de análisis predictivo en marketing digital para ajustar campañas en tiempo real, dirigirse a audiencias específicas y maximizar el retorno de la inversión",
+    "explanation": "El temario señala que el análisis de datos, la vigilancia y el análisis predictivo —como ajustar campañas en marketing digital en tiempo real— ayudan a detectar y aprovechar nuevas oportunidades de mercado.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 84,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q85",
+    "type": "single_choice",
+    "question": "¿Cuándo y por quién fue adoptada la Agenda 2030 para el Desarrollo Sostenible según el temario?",
+    "options": [
+      "En septiembre de 2015 por los Estados miembros de las Naciones Unidas",
+      "En diciembre de 2026 por la Unión Europea en exclusiva",
+      "En enero de 2000 por el Ministerio de Educación",
+      "En marzo de 2010 por la Organización Mundial del Comercio"
+    ],
+    "correct_answer": "En septiembre de 2015 por los Estados miembros de las Naciones Unidas",
+    "explanation": "El temario indica que la Agenda 2030 para el Desarrollo Sostenible es un plan de acción global adoptado por los Estados miembros de las Naciones Unidas en septiembre de 2015.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 85,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q86",
+    "type": "single_choice",
+    "question": "¿En cuántos Objetivos de Desarrollo Sostenible (ODS) se articula la Agenda 2030?",
+    "options": [
+      "En 17 Objetivos de Desarrollo Sostenible",
+      "En 5 Objetivos de Desarrollo Sostenible",
+      "En 12 Objetivos de Desarrollo Sostenible",
+      "En 25 Objetivos de Desarrollo Sostenible"
+    ],
+    "correct_answer": "En 17 Objetivos de Desarrollo Sostenible",
+    "explanation": "El temario establece que la Agenda 2030 se articula en torno a 17 Objetivos de Desarrollo Sostenible (ODS) con el horizonte del año 2030.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 86,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q87",
+    "type": "single_choice",
+    "question": "Según el documento de soluciones de tarea del Tema 3 para la familia de Informática y Comunicación, ¿qué ODS se mencionan como especialmente relevantes?",
+    "options": [
+      "ODS 4 (Educación de Calidad), ODS 8 (Trabajo Decente y Crecimiento Económico), ODS 9 (Industria, Innovación e Infraestructura) y ODS 17 (Alianzas para Lograr los Objetivos)",
+      "Únicamente ODS 14 (Vida Submarina) y ODS 2 (Hambre Cero)",
+      "ODS 1 (Fin de la Pobreza) y ODS 5 (Igualdad de Género) en exclusiva",
+      "Ningún ODS se vincula a la familia de Informática y Comunicación"
+    ],
+    "correct_answer": "ODS 4 (Educación de Calidad), ODS 8 (Trabajo Decente y Crecimiento Económico), ODS 9 (Industria, Innovación e Infraestructura) y ODS 17 (Alianzas para Lograr los Objetivos)",
+    "explanation": "El solucionario del Tema 3 asocia la familia de Informática y Comunicación con los ODS 4, 8, 9 y 17 por su vínculo con la alfabetización digital, el emprendimiento tecnológico, las infraestructuras digitales innovadoras y la colaboración multisectorial.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 87,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q88",
+    "type": "single_choice",
+    "question": "Según el solucionario de tareas del Tema 3 para Electricidad y Electrónica, ¿qué ODS se destacan como más relevantes?",
+    "options": [
+      "ODS 7, ODS 9, ODS 11 y ODS 13",
+      "ODS 1, ODS 3, ODS 5 y ODS 16",
+      "ODS 2, ODS 4, ODS 6 y ODS 10",
+      "ODS 8, ODS 12, ODS 14 y ODS 15"
+    ],
+    "correct_answer": "ODS 7, ODS 9, ODS 11 y ODS 13",
+    "explanation": "Para Electricidad y Electrónica, el documento destaca el ODS 7 (Energía Asequible y No Contaminante), ODS 9 (Industria, Innovación e Infraestructura), ODS 11 (Ciudades y Comunidades Sostenibles) y ODS 13 (Acción por el Clima).",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 88,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q89",
+    "type": "single_choice",
+    "question": "Según el solucionario de tareas del Tema 3 para Energía y Agua, ¿qué ODS se señalan como más relevantes?",
+    "options": [
+      "ODS 6, ODS 7, ODS 13 y ODS 14",
+      "ODS 1, ODS 4, ODS 5 y ODS 9",
+      "ODS 3, ODS 8, ODS 10 y ODS 12",
+      "ODS 2, ODS 11, ODS 16 y ODS 17"
+    ],
+    "correct_answer": "ODS 6, ODS 7, ODS 13 y ODS 14",
+    "explanation": "Para Energía y Agua, el solucionario indica los ODS 6 (Agua Limpia y Saneamiento), ODS 7 (Energía Asequible y No Contaminante), ODS 13 (Acción por el Clima) y ODS 14 (Vida Submarina).",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 89,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "tema3_q90",
+    "type": "single_choice",
+    "question": "¿Cuál es el propósito general de la Agenda 2030 para el Desarrollo Sostenible según el temario?",
+    "options": [
+      "Erradicar la pobreza, proteger el planeta y garantizar que todas las personas disfruten de paz y prosperidad para el año 2030",
+      "Sustituir las metodologías ágiles por procesos productivos lineales sin control ambiental",
+      "Limitar el desarrollo económico a los países con mayor infraestructura digital",
+      "Centralizar la selección de personal en portales privados de empleo"
+    ],
+    "correct_answer": "Erradicar la pobreza, proteger el planeta y garantizar que todas las personas disfruten de paz y prosperidad para el año 2030",
+    "explanation": "El temario define la Agenda 2030 como un marco universal para erradicar la pobreza, proteger el planeta y promover la paz y la prosperidad para todas las personas hacia el año 2030.",
+    "meta": {
+      "tema": "Tema 3. Las habilidades emprendedoras: modernización y sostenibilidad del sector productivo",
+      "original_question_number": 90,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  }
+
+  ]
+}
